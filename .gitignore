@@ -1,0 +1,110 @@
+# ====================================
+# Node.js & Express Server
+# ====================================
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directories
+coverage
+*.lcov
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build / Production
+dist/
+build/
+out/
+
+# TypeScript generated files
+*.tsbuildinfo
+
+# dotenv environment variables
+.env
+.env.*
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Local environment configs
+*.local
+
+# Parcel cache
+.cache
+.parcel-cache
+
+# Next.js cache (just in case)
+.next/
+out/
+
+# Svelte / Vite / React cache
+.vite/
+vite.config.js.timestamp*
+vite.config.ts.timestamp*
+
+# Temporary files
+tmp/
+temp/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor & IDE folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Optional lock files (choose based on your package manager)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# PM2 logs and dumps
+.pnpm-store
+.pm2/logs
+.pm2/pids
+.pm2/dump.pm2
+
+# Nodemon
+nodemon-debug.log
+
+# ESLint cache
+.eslintcache
+
+# Prettier cache
+.prettier.cache
+
+# Firebase cache (if used)
+.firebase/
+.firebaserc
+
+# Serverless framework
+.serverless/
+
+# Prisma
+prisma/*.db
+prisma/migrations/
+prisma/dev.db
+prisma/test.db
+
+# Docker (if used)
+docker-data/
